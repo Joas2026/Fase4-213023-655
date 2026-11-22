@@ -6,3 +6,84 @@
 2026-11-16 00:01:38,460 | INFO | Iniciando la aplicación principal desde main.py.
 2026-11-16 00:01:52,356 | INFO | Iniciando la aplicación principal desde main.py.
 2026-11-16 00:02:16,212 | INFO | Iniciando la aplicación principal desde main.py.
+2026-11-21 23:00:05,090 | INFO | === Inicio de la simulación ===
+2026-11-21 23:00:05,387 | INFO | Cliente registrado: Cliente #1: Ana Pérez | ana@correo.com | 3001234567
+2026-11-21 23:00:05,388 | ERROR | Registro de cliente fallido: Correo inválido: 'pedro-correo'.
+2026-11-21 23:00:05,388 | ERROR | Registro de cliente fallido: El nombre debe tener al menos 3 caracteres.
+2026-11-21 23:00:05,388 | INFO | Cliente registrado: Cliente #2: Luis Mora | luis@correo.com | 3109876543
+2026-11-21 23:00:05,389 | INFO | Servicio creado: Sala 'Sala Norte' | capacidad 12 | $50000/h
+2026-11-21 23:00:05,389 | ERROR | Creación de servicio fallida (ReservaSala): La tarifa por hora debe ser un número mayor que 0.
+2026-11-21 23:00:05,389 | INFO | Servicio creado: Equipo 'Proyector HD' | $15000/h + depósito $30000
+2026-11-21 23:00:05,389 | INFO | Servicio creado: Asesoría 'Asesoría Python' (Programación, senior) | $80000/h
+2026-11-21 23:00:05,389 | INFO | Reserva #6 confirmada.
+2026-11-21 23:00:05,455 | INFO | Reserva #6 procesada. Costo: 178500.0
+2026-11-21 23:00:05,455 | INFO | Fin del procesamiento de la reserva #6.
+2026-11-21 23:00:05,455 | INFO | Operación de reserva finalizada.
+2026-11-21 23:00:05,489 | ERROR | Reserva fallida: Duración de la reserva inválida. (causa: Las horas deben estar entre 1 y 8.)
+2026-11-21 23:00:05,489 | INFO | Operación de reserva finalizada.
+2026-11-21 23:00:05,489 | ERROR | Reserva fallida: El servicio 'Proyector HD' no está disponible.
+2026-11-21 23:00:05,489 | INFO | Operación de reserva finalizada.
+2026-11-21 23:00:05,490 | INFO | Reserva #7 confirmada.
+2026-11-21 23:00:05,490 | INFO | Reserva #7 procesada. Costo: 172800.0
+2026-11-21 23:00:05,490 | INFO | Fin del procesamiento de la reserva #7.
+2026-11-21 23:00:05,490 | INFO | Operación de reserva finalizada.
+2026-11-21 23:00:05,490 | ERROR | Reserva fallida: La reserva necesita un cliente válido.
+2026-11-21 23:00:05,490 | INFO | Operación de reserva finalizada.
+2026-11-21 23:00:05,490 | INFO | Reserva #6 cancelada.
+2026-11-21 23:00:05,490 | INFO | Fin del procesamiento de la reserva #6.
+2026-11-21 23:00:05,490 | ERROR | Operación no permitida: Solo se procesan reservas confirmadas.
+2026-11-21 23:00:05,491 | INFO | === Fin de la simulación ===
+2026-11-21 23:02:03,851 | INFO | === Inicio de la simulación ===
+2026-11-21 23:02:03,852 | INFO | Cliente registrado: Cliente #1: Ana Pérez | ana@correo.com | 3001234567
+2026-11-21 23:02:03,852 | ERROR | Registro de cliente fallido: Correo inválido: 'pedro-correo'.
+2026-11-21 23:02:03,853 | ERROR | Registro de cliente fallido: El nombre debe tener al menos 3 caracteres.
+2026-11-21 23:02:03,853 | INFO | Cliente registrado: Cliente #2: Luis Mora | luis@correo.com | 3109876543
+2026-11-21 23:02:03,853 | INFO | Servicio creado: Sala 'Sala Norte' | capacidad 12 | $50000/h
+2026-11-21 23:02:03,853 | ERROR | Creación de servicio fallida (ReservaSala): La tarifa por hora debe ser un número mayor que 0.
+2026-11-21 23:02:03,853 | INFO | Servicio creado: Equipo 'Proyector HD' | $15000/h + depósito $30000
+2026-11-21 23:02:03,854 | INFO | Servicio creado: Asesoría 'Asesoría Python' (Programación, senior) | $80000/h
+2026-11-21 23:02:03,854 | INFO | Reserva #6 confirmada.
+2026-11-21 23:02:03,854 | INFO | Reserva #6 procesada. Costo: 178500.0
+2026-11-21 23:02:03,854 | INFO | Fin del procesamiento de la reserva #6.
+2026-11-21 23:02:03,854 | INFO | Operación de reserva finalizada.
+2026-11-21 23:02:03,854 | ERROR | Reserva fallida: Duración de la reserva inválida. (causa: Las horas deben estar entre 1 y 8.)
+2026-11-21 23:02:03,855 | INFO | Operación de reserva finalizada.
+2026-11-21 23:02:03,855 | ERROR | Reserva fallida: El servicio 'Proyector HD' no está disponible.
+2026-11-21 23:02:03,855 | INFO | Operación de reserva finalizada.
+2026-11-21 23:02:03,855 | INFO | Reserva #7 confirmada.
+2026-11-21 23:02:03,855 | INFO | Reserva #7 procesada. Costo: 172800.0
+2026-11-21 23:02:03,855 | INFO | Fin del procesamiento de la reserva #7.
+2026-11-21 23:02:03,855 | INFO | Operación de reserva finalizada.
+2026-11-21 23:02:03,855 | ERROR | Reserva fallida: La reserva necesita un cliente válido.
+2026-11-21 23:02:03,856 | INFO | Operación de reserva finalizada.
+2026-11-21 23:02:03,856 | INFO | Reserva #6 cancelada.
+2026-11-21 23:02:03,856 | INFO | Fin del procesamiento de la reserva #6.
+2026-11-21 23:02:03,856 | ERROR | Operación no permitida: Solo se procesan reservas confirmadas.
+2026-11-21 23:02:03,856 | INFO | === Fin de la simulación ===
+2026-11-21 23:10:24,403 | INFO | === Inicio de la simulación ===
+2026-11-21 23:10:24,404 | INFO | Cliente registrado: Cliente #1: Ana Pérez | ana@correo.com | 3001234567
+2026-11-21 23:10:24,405 | ERROR | Registro de cliente fallido: Correo inválido: 'pedro-correo'.
+2026-11-21 23:10:24,405 | ERROR | Registro de cliente fallido: El nombre debe tener al menos 3 caracteres.
+2026-11-21 23:10:24,405 | INFO | Cliente registrado: Cliente #2: Luis Mora | luis@correo.com | 3109876543
+2026-11-21 23:10:24,405 | INFO | Servicio creado: Sala 'Sala Norte' | capacidad 12 | $50000/h
+2026-11-21 23:10:24,406 | ERROR | Creación de servicio fallida (ReservaSala): La tarifa por hora debe ser un número mayor que 0.
+2026-11-21 23:10:24,406 | INFO | Servicio creado: Equipo 'Proyector HD' | $15000/h + depósito $30000
+2026-11-21 23:10:24,406 | INFO | Servicio creado: Asesoría 'Asesoría Python' (Programación, senior) | $80000/h
+2026-11-21 23:10:24,406 | INFO | Reserva #6 confirmada.
+2026-11-21 23:10:24,406 | INFO | Reserva #6 procesada. Costo: 178500.0
+2026-11-21 23:10:24,406 | INFO | Fin del procesamiento de la reserva #6.
+2026-11-21 23:10:24,406 | INFO | Operación de reserva finalizada.
+2026-11-21 23:10:24,407 | ERROR | Reserva fallida: Duración de la reserva inválida. (causa: Las horas deben estar entre 1 y 8.)
+2026-11-21 23:10:24,407 | INFO | Operación de reserva finalizada.
+2026-11-21 23:10:24,407 | ERROR | Reserva fallida: El servicio 'Proyector HD' no está disponible.
+2026-11-21 23:10:24,407 | INFO | Operación de reserva finalizada.
+2026-11-21 23:10:24,407 | INFO | Reserva #7 confirmada.
+2026-11-21 23:10:24,407 | INFO | Reserva #7 procesada. Costo: 172800.0
+2026-11-21 23:10:24,407 | INFO | Fin del procesamiento de la reserva #7.
+2026-11-21 23:10:24,407 | INFO | Operación de reserva finalizada.
+2026-11-21 23:10:24,408 | ERROR | Reserva fallida: La reserva necesita un cliente válido.
+2026-11-21 23:10:24,408 | INFO | Operación de reserva finalizada.
+2026-11-21 23:10:24,408 | INFO | Reserva #6 cancelada.
+2026-11-21 23:10:24,408 | INFO | Fin del procesamiento de la reserva #6.
+2026-11-21 23:10:24,408 | ERROR | Operación no permitida: Solo se procesan reservas confirmadas.
+2026-11-21 23:10:24,408 | INFO | === Fin de la simulación ===
